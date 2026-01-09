@@ -1,0 +1,1 @@
+A Blackjack game made using Python , it is a classic Card Game where the  main objective is to get to the value close to 21.
